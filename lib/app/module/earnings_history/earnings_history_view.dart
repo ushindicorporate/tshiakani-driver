@@ -10,7 +10,7 @@ class EarningsHistoryView extends GetView<EarningsHistoryController> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: const Text('Mes Gains & Historique'),
+        title: const Text('Mes Gains & Historique.'),
         centerTitle: true,
       ),
       body: Obx(() {
